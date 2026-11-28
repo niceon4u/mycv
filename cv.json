@@ -1,11 +1,11 @@
 {
-  "name": "Alex Morgan",
-  "title": "Junior Data Analyst",
-  "location": "Manchester, UK",
-  "email": "alex.morgan.jobs@example.com",
-  "links": {
-    "GitHub": "https://github.com/alexmorgan",
-    "LinkedIn": "https://www.linkedin.com/in/alexmorgan"
+  "name": "Godfrey Ejieh",
+  "title": "IT Business Analyst",
+  "location": "Guildford, UK",
+  "email": "godfreyejieh@gmail.com",
+  "links": {www.linkedin.com/in/godfrey-ejieh-9b505312b
+    "GitHub": "https://github.com/godfreyejieh",
+    "LinkedIn": "https://.linkedin.com/in/godfrey-ejieh-9b505312b"
   },
   "summary": "Data analyst with two years' experience turning messy operational data into clear dashboards. Comfortable with SQL, Python and Power BI, and known for explaining numbers to non-technical teams.",
   "skills": ["SQL", "Python", "pandas", "Power BI", "Excel", "Data cleaning", "Stakeholder communication", "Git"],
